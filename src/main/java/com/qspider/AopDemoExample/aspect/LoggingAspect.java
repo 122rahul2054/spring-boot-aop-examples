@@ -127,7 +127,5 @@ public class LoggingAspect {
     }
 }
 
-class A{
-    
-}
+
 
