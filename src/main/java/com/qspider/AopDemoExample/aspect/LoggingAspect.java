@@ -127,5 +127,14 @@ public class LoggingAspect {
     }
 }
 
+class User1{
+    int id;
+    String name;
+    User1(int id, String name){
+        this.id = id;
+        this.name = name;
+    }
+}
+
 
 
