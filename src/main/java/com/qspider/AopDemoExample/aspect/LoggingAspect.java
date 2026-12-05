@@ -127,6 +127,7 @@ public class LoggingAspect {
     }
 }
 
+<<<<<<< HEAD
 class User1{
     int id;
     String name;
@@ -134,6 +135,10 @@ class User1{
         this.id = id;
         this.name = name;
     }
+=======
+class User{
+    int a =10;
+>>>>>>> 9d8fdc672d09d265b080b9717ad3efe80540fc62
 }
 
 
