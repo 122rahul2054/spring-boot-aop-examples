@@ -127,3 +127,6 @@ public class LoggingAspect {
     }
 }
 
+class user{
+    int a=10;
+}
