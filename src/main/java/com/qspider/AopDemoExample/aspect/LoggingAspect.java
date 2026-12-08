@@ -130,3 +130,11 @@ public class LoggingAspect {
 class user{
     int a=10;
 }
+
+
+class main{
+    public static void main(String[] args) {
+        user u=new user();
+        System.out.println(u.a);
+    }
+}
